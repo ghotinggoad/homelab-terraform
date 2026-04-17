@@ -100,8 +100,8 @@ resource "proxmox_virtual_environment_vm" "vms" {
     cores = each.value.vcpu_count
   }
   memory {
-    dedicated = each.value.memory_size_min
-    floating = each.value.memory_size_max
+    floating = each.value.memory_size_min
+    dedicated = each.value.memory_size_max
   }
   efi_disk {
     datastore_id = var.proxmox.datastores.domains

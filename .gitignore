@@ -1,6 +1,11 @@
+*.sublime-*
+!sample.tfvars.json
 .terraform*
 .tofu*
+*.tfvars*
 *.auto.tfvars*
 *.log*
 *.tfplan*
 *.tfstate*
+tfstate
+tfvars

@@ -9,6 +9,9 @@ network:
       dhcp4: no
       addresses:
         - ${nic.ip_address}/${nic.prefix_length}
+      %{~ if nic.default ~}
+      gateway4: ${nic.gateway}
+      %{~ endif ~}
       nameservers:
         addresses:
           %{~ for dns_server in nic.dns_servers ~}
